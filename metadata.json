@@ -1,0 +1,10 @@
+{
+  "name": "AI语文听写小老师",
+  "description": "面向小学二年级学生的AI语文听写与阅读理解系统。支持OCR教材提取、TTS语音听写、AI拍照批改、艾宾浩斯记忆科学复习和易错字图文讲解。",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
